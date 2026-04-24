@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Newsletter IA — Restez à la pointe de l'intelligence artificielle</title>
+  <meta name="description" content="Recevez chaque semaine les avancées les plus importantes en intelligence artificielle, décryptées par des experts." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Blobs d'arrière-plan animés -->
+  <div class="bg-blobs" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- Grille décorative -->
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <main class="container">
+
+    <!-- Badge -->
+    <div class="badge">
+      <span class="badge-dot"></span>
+      Nouvelle édition chaque semaine
+    </div>
+
+    <!-- En-tête -->
+    <header class="header">
+      <div class="logo" aria-hidden="true">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+          <circle cx="20" cy="20" r="19" stroke="url(#grad)" stroke-width="2"/>
+          <path d="M13 20c0-3.866 3.134-7 7-7s7 3.134 7 7-3.134 7-7 7" stroke="url(#grad)" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="20" cy="20" r="3" fill="url(#grad)"/>
+          <path d="M20 9v2M20 29v2M9 20h2M29 20h2" stroke="url(#grad)" stroke-width="2" stroke-linecap="round"/>
+          <defs>
+            <linearGradient id="grad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#818cf8"/>
+              <stop offset="1" stop-color="#06b6d4"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <h1 class="title">
+        L'IA décryptée,<br />
+        <span class="gradient-text">chaque semaine.</span>
+      </h1>
+      <p class="subtitle">
+        Rejoignez +100 professionnels qui reçoivent chaque lundi les avancées
+        les plus importantes en intelligence artificielle — sans bruit, sans jargon.
+      </p>
+    </header>
+
+    <!-- Carte du formulaire -->
+    <section class="card" aria-label="Formulaire d'inscription">
+
+      <!-- État formulaire -->
+      <div id="form-view">
+        <h2 class="card-title">Inscription gratuite</h2>
+
+        <form id="subscribe-form" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="firstName">Prénom</label>
+              <input
+                type="text"
+                id="firstName"
+                name="firstName"
+                placeholder="Elon"
+                autocomplete="given-name"
+                required
+              />
+              <span class="field-error" id="error-firstName"></span>
+            </div>
+            <div class="field">
+              <label for="lastName">Nom</label>
+              <input
+                type="text"
+                id="lastName"
+                name="lastName"
+                placeholder="Musk"
+                autocomplete="family-name"
+                required
+              />
+              <span class="field-error" id="error-lastName"></span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="email">Adresse email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="elon.musk@ai.io"
+              autocomplete="email"
+              required
+            />
+            <span class="field-error" id="error-email"></span>
+          </div>
+
+          <div class="server-error" id="server-error" role="alert" aria-live="polite"></div>
+
+          <button type="submit" class="btn-submit" id="submit-btn">
+            <span class="btn-text">Rejoindre la newsletter</span>
+            <span class="btn-loader" aria-hidden="true"></span>
+          </button>
+        </form>
+
+        <p class="legal">
+          Aucun spam. Désinscription en un clic à tout moment.
+          <br />En vous inscrivant, vous acceptez de recevoir notre newsletter hebdomadaire.
+        </p>
+      </div>
+
+      <!-- État succès -->
+      <div id="success-view" class="success-view" hidden>
+        <div class="success-icon" aria-hidden="true">
+          <svg viewBox="0 0 52 52" fill="none">
+            <circle class="success-circle" cx="26" cy="26" r="25" stroke="url(#sg)" stroke-width="2"/>
+            <path class="success-check" d="M14 26l8 8 16-16" stroke="url(#sg)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <defs>
+              <linearGradient id="sg" x1="0" y1="0" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#818cf8"/>
+                <stop offset="1" stop-color="#06b6d4"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <h2 class="success-title">Bienvenue à bord !</h2>
+        <p class="success-text" id="success-message"></p>
+        <p class="success-hint">
+          Vérifiez votre boîte mail — votre premier numéro arrive lundi prochain.
+        </p>
+      </div>
+
+    </section>
+
+    <!-- Indicateurs sociaux -->
+    <div class="social-proof">
+      <div class="avatars" aria-hidden="true">
+        <div class="avatar" style="background: linear-gradient(135deg, #818cf8, #06b6d4)">M</div>
+        <div class="avatar" style="background: linear-gradient(135deg, #f472b6, #818cf8)">T</div>
+        <div class="avatar" style="background: linear-gradient(135deg, #34d399, #06b6d4)">A</div>
+        <div class="avatar" style="background: linear-gradient(135deg, #fb923c, #f472b6)">L</div>
+      </div>
+      <p>Rejoignez +100 professionnels qui reçoivent chaque lundi les actualités les plus importantes en intelligence artificielle — sans bruit, sans jargon.</p>
+    </div>
+
+    <!-- Fonctionnalités -->
+    <div class="features">
+      <div class="feature">
+        <div class="feature-icon" aria-hidden="true">⚡</div>
+        <div>
+          <strong>Actuel</strong>
+          <span>Les dernières actu IA chaque semaine</span>
+        </div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon" aria-hidden="true">🎯</div>
+        <div>
+          <strong>Concis</strong>
+          <span>5 minutes de lecture, 100% de valeur</span>
+        </div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon" aria-hidden="true">🔒</div>
+        <div>
+          <strong>Gratuit</strong>
+          <span>Sans publicité, sans frais cachés</span>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <p>© 2024 Newsletter IA — Fait avec passion pour la communauté tech francophone</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
